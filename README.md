@@ -1,5 +1,7 @@
 # BotFactory · A MoneyBot Original
 
+**Play:** [https://botfactory-nine.vercel.app](https://botfactory-nine.vercel.app)
+
 Factory tycoon: grow a garage into a Mega Plant. Built on the BotBank engine.
 
 - **Run the line:** Laser Cutter → Welding Cell → Assembly → Paint Booth → QA Scanner → Shipping
